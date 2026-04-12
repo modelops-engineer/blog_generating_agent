@@ -4,6 +4,7 @@
 # Langchain core Model
 langchain
 langchain-core
+langchain_community
 
 # Open AI Integration
 langchain-openai
